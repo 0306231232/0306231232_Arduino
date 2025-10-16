@@ -1,8 +1,4 @@
 #include <Wire.h>
-//#include <LiquidCrystal_I2C.h>
-
-//LiquidCrystal_I2C lcd(0x27, 16, 2);
-
 #include <LiquidCrystal.h>
 LiquidCrystal lcd(12, 10, 5, 4, 3, 2);
 

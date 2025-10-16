@@ -17,12 +17,12 @@ void setup() {
 void loop() {
   float temp = (5.0 * analogRead(lm35) * 100.0 / 1024.0);
   float tempF = (temp * 1.8) + 32;
-  //LCD
+
   lcd.setCursor(0, 0);
   lcd.print("TEMP: ");
   lcd.setCursor(6, 0);
   lcd.print(state == 1 ? temp : tempF);
-  //BTN
+
   if (CbtnS == LOW && digitalRead(Cbtn) == HIGH) {
     CbtnS = digitalRead(Cbtn);
     lcd.clear();

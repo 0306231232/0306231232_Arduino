@@ -26,7 +26,7 @@ void loop() {
   lcd.print("TEMP: ");
   lcd.setCursor(6, 0);
   lcd.print(stateT == 1 ? temp : tempF);
-  //BTN
+
   if (btnS == LOW && digitalRead(btn) == HIGH) {
     btnS = digitalRead(btn);
     lcd.clear();
@@ -53,7 +53,7 @@ void loop() {
       }
   }
 
-  //LED
+
   state = temp < 17 ? 0 : (temp > 30 ? 2 : 1);
 
   switch (state) {
